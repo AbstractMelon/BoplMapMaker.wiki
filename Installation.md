@@ -1,20 +1,20 @@
 # Installation
 
-Follow these steps to install the Boplmap Mod for [insert game name]:
+Follow these steps to install the Boplmap Mod for Bopl Battle:
 
 ## Prerequisites
 Before installing the Boplmap Mod, make sure you have the following prerequisites:
 
-- [BepInEx](link-to-bepinex) installed
-- [Splatch](link-to-splatch) installed
-- [Latest version of the Boplmap Mod](link-to-latest-release) downloaded
+- [BepInEx](https://github.com/BepInEx/BepInEx) installed
+- [Slotch](https://github.com/commandblox/Splotch) installed
+- [Latest version of the Boplmap Mod](https://github.com/AbstractMelon/BoplMapMaker) downloaded
 
 ## Steps
 1. **Download Boplmap Mod:**
-   - Go to the [releases section](link-to-releases) of the Boplmap Mod repository.
+   - Go to the [releases section](https://github.com/AbstractMelon/BoplMapMaker) of the Boplmap Mod repository.
    - Download the latest version of the mod.
 
-2. **Install BepInEx and Splatch:**
+2. **Install BepInEx and Slotch:**
    - If you haven't already installed BepInEx and Splatch, follow the installation instructions provided on their respective GitHub repositories.
 
 3. **Extract Mod Files:**
@@ -37,9 +37,9 @@ Before installing the Boplmap Mod, make sure you have the following prerequisite
 If you encounter any issues during the installation process, refer to the troubleshooting section in the mod's documentation or seek assistance from the mod's community forums.
 
 ## Additional Resources
-- [BepInEx GitHub Repository](link-to-bepinex-repo)
-- [Splatch GitHub Repository](link-to-splatch-repo)
-- [Boplmap Mod GitHub Repository](link-to-mod-repo)
+- [BepInEx GitHub Repository](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.22)
+- [Splatch GitHub Repository](https://github.com/commandblox/Splotch/releases/tag/v0.4.0)
+- [Boplmap Mod GitHub Repository](https://github.com/AbstractMelon/BoplMapMaker)
 
 If you have any questions or need further assistance, feel free to reach out to the mod's developers or community members for support.
 
