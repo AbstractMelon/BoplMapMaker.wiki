@@ -1,7 +1,6 @@
 # Welcome to the Boplmap Mod Wiki!
 
-## Introduction
-Welcome to the official wiki for the Boplmap Mod! This wiki serves as a comprehensive resource for users and developers interested in learning about and contributing to the Boplmap Mod project.
+This is the place to be if you want to know all about the Boplmap Mod. Whether you're a player or a developer, this wiki has everything you need to learn about and get involved with the Boplmap Mod project.
 
 ## Contents
 - [Getting Started](#getting-started)
@@ -11,12 +10,3 @@ Welcome to the official wiki for the Boplmap Mod! This wiki serves as a comprehe
 - [Feedback](#feedback)
 - [Contributing](#contributing)
 - [License](#license)
-
-## Links
-- [Getting Started Guide](link-to-getting-started-page)
-- [Installation Guide](link-to-installation-page)
-- [Usage Guide](link-to-usage-page)
-- [Creating Custom Maps Guide](link-to-custom-maps-page)
-- [Feedback Section](link-to-feedback-page)
-- [Contributing Guidelines](link-to-contributing-page)
-- [License Information](link-to-license-page)
