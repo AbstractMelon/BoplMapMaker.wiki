@@ -25,9 +25,9 @@ Arrange the information in your `.boplmap` file like this:
       "type": "Platform",
       "blank": false
     },
-    // Add more platform elements as needed
   ]
 }
+```
 ## Step 4: Save and Test Your Map
 After finishing up your map, save it as a `.boplmap` file and put it in the right maps folder. Then, start the game, load your new map, and give it a try to make sure it works like you want it to.
 
