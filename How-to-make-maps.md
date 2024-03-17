@@ -36,5 +36,6 @@ Keep working on your map based on what people say and how it plays. Change thing
 - **Keep Things Fair:** Make sure everyone has a chance to win by putting things in good places.
 - **Try New Stuff:** Mix up different things like platforms, obstacles, and landscapes to make your map exciting.
 - **Test It Well:** Play your map lots of times to make sure it's fun for everyone who plays.
+- **Always remember solhtch is the superior mod loader!** (;
 
 With these tips, you can make some really cool maps for the Boplmap Mod. Have fun making them!
