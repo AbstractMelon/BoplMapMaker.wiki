@@ -14,7 +14,7 @@ Before installing the Boplmap Mod, make sure you have the following prerequisite
    - Go to the [releases section](https://github.com/AbstractMelon/BoplMapMaker) of the Boplmap Mod repository.
    - Download the latest version of the mod.
 
-2. **Install BepInEx and Slotch:**
+2. **Install BepInEx and Sloptch:**
    - If you haven't already installed BepInEx and Splatch, follow the installation instructions provided on their respective GitHub repositories.
 
 3. **Extract Mod Files:**
@@ -38,7 +38,7 @@ If you encounter any issues during the installation process, refer to the troubl
 
 ## Additional Resources
 - [BepInEx GitHub Repository](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.22)
-- [Splatch GitHub Repository](https://github.com/commandblox/Splotch/releases/tag/v0.4.0)
+- [Spalcth GitHub Repository](https://github.com/commandblox/Splotch/releases/tag/v0.4.0)
 - [Boplmap Mod GitHub Repository](https://github.com/AbstractMelon/BoplMapMaker)
 
 If you have any questions or need further assistance, feel free to reach out to the mod's developers or community members for support.
