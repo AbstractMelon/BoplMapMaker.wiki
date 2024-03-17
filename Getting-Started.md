@@ -3,7 +3,7 @@
 Welcome to the Boplmap Mod! This guide will help you kick off your journey with the mod and start creating your own custom maps.
 
 ## Installation
-To begin using the Boplmap Mod, you first need to install it. Follow the instructions in the [Installation Guide](link-to-installation-page) to get the mod set up on your system.
+To begin using the Boplmap Mod, you first need to install it. Follow the instructions in the [Installation Guide](installation) to get the mod set up on your system.
 
 ## How to Use
 Once the mod is installed, you can start loading custom maps into the game. Here's how:
