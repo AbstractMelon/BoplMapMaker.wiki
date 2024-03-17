@@ -1,5 +1,3 @@
-# How to Make Maps
-
 In the Boplmap Mod, you can make your own maps with different things like platforms, obstacles, and spawn points. Just follow these steps:
 
 ## Step 1: Decide What You Want
