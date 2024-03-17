@@ -19,7 +19,7 @@ Once the mod is installed, you can start loading custom maps into the game. Here
 5. **Start Playing:** Once your custom map is loaded, jump in and tackle the new challenges it presents!
 
 ## Creating Your Own Maps
-Interested in crafting your own custom maps? Check out our [How to Make Maps](link-to-how-to-make-maps-page) guide. It'll walk you through the process step by step.
+Interested in crafting your own custom maps? Check out our [How to Make Maps](how-to-make-maps) guide. It'll walk you through the process step by step.
 
 ## Need Help or Have Feedback?
 We're here for you! If you run into any issues or have questions about using the Boplmap Mod, don't hesitate to reach out. You can find us on the mod's community forums or GitHub repository.
