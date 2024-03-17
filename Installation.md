@@ -1,5 +1,3 @@
-# Installation
-
 Follow these steps to install the Boplmap Mod for Bopl Battle:
 
 ## Prerequisites
